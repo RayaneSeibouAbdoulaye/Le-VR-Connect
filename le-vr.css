@@ -1,8 +1,9 @@
 @font-face {
-    font-family: '';
-    src: url("fonts") format('woff2');
+    font-family: 'Bakso';
+    src: url("fonts/BaksoSapi.otf") format('woff2');
     font-display: swap;
 }
+
 
 * {
     margin: 0;
@@ -12,6 +13,50 @@
 
 h1 a {
     text-decoration: none;
+    color: crimson;
+}
+
+.vert {
+    color: green;
+}
+
+.jaune {
+    color: yellow;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+    list-style: none;
+}
+
+nav a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.a-propos {
+    max-width: 800px;
+    margin: 0 auto;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.acroche1 {
+    text-align: center;
+}
+
+.acroche2 {
+    text-align: center;
+}
+
+.acroche3 {
+    text-align: center;
+}
+
+.acroche4 {
+    text-align: center;
 }
 
 header .container {
@@ -22,17 +67,57 @@ header .container {
 }
 
 header h1 {
-    font-size: 50px;
-    font-weight: 700;
+    font-size: 80px;
+    font-weight: 400;
+    font-family: 'Bakso';
 }
 
 body {
     font-family: monospace;
+    background-color: #0b0b0b;
+    /* fond sombre façon Petros */
+    color: #c8c8c8;
+    /* texte gris clair, pas blanc pur : plus doux à lire */
+    line-height: 1.8;
 }
 
-div h2{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    padding: 30px;
+/* INGRÉDIENTS 1 : la colonne étroite posée au centre */
+main {
+    max-width: 700px;
+    margin: 0 auto;
+    /* 0 en haut/bas, auto gauche/droite = centrée */
+    padding: 40px 20px;
+    /* respiration autour de la colonne */
+}
+
+/* INGRÉDIENT 4 : titres petits, discrets, alignés à gauche */
+main h2 {
+    font-size: 1.3rem;
+    color: #e6e6e6;
+    margin-bottom: 1rem;
+}
+
+/* INGRÉDIENT 2 : texte à gauche dans la colonne + espace entre paragraphes */
+main p {
+    text-align: left;
+    margin-bottom: 1.6rem;
+}
+
+div h2 {
+    text-align: center;
+}
+
+/* ===== MOBILE : s'active seulement sous 600px de large ===== */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 2.5rem;
+        /* le titre passe de 80px à ~40px : il tient sur un téléphone */
+    }
+
+    nav ul {
+        gap: 1.2rem;
+        /* écarts resserrés entre les liens */
+        flex-wrap: wrap;
+        /* si ça ne tient toujours pas, les liens passent sur 2 lignes */
+    }
 }

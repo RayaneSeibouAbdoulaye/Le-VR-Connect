@@ -1,0 +1,106 @@
+@font-face {
+    font-family: 'Bakso';
+    src: url("fonts/BaksoSapi.otf") format('opentype');
+    font-display: swap;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: monospace;
+    background-color: #0b0b0b;
+    color: #c8c8c8;
+    line-height: 1.8;
+}
+
+.vert {
+    color: green;
+}
+
+.jaune {
+    color: yellow;
+}
+
+
+h1 a {
+    text-decoration: none;
+    color: crimson;
+}
+
+header .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+}
+
+header h1 {
+    font-size: 80px;
+    font-weight: 300;
+    font-family: 'Bakso';
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+    list-style: none;
+}
+
+nav a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.titre {
+    text-align: center;
+    padding: 30px 10px 10px;
+}
+
+.socials {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    margin-top: 30px;
+}
+
+.socials img {
+    width: 32px;
+    height: 32px;
+}
+
+.socials a {
+    text-decoration: none;
+}
+
+/* La rangée d'icônes réseaux */
+.socials {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    margin-top: 30px;
+}
+
+.socials img {
+    width: 28px;
+    height: 28px;
+}
+
+/* ===== MOBILE : s'active seulement sous 600px de large ===== */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 2.5rem;
+        /* le titre passe de 80px à ~40px : il tient sur un téléphone */
+    }
+
+    nav ul {
+        gap: 1.2rem;
+        /* écarts resserrés entre les liens */
+        flex-wrap: wrap;
+        /* si ça ne tient toujours pas, les liens passent sur 2 lignes */
+    }
+}

@@ -1,0 +1,125 @@
+@font-face {
+    font-family: 'Bakso';
+    src: url("fonts/BaksoSapi.otf") format('woff2');
+    font-display: swap;
+}
+
+body {
+    font-family: monospace;
+    background-color: #0b0b0b;
+    color: #c8c8c8;
+    line-height: 1.8;
+}
+
+/* Reset : tout repart de zéro */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Le lien du titre : sans soulignement */
+h1 a {
+    text-decoration: none;
+    color: green;
+}
+
+.jaune {
+    color: yellow;
+}
+
+.rouge {
+    color: crimson;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+    list-style: none;
+}
+
+nav a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+/* Header identique aux autres pages : titre centré */
+header .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+}
+
+header h1 {
+    font-size: 80px;
+    font-weight: 300;
+    font-family: 'Bakso';
+}
+
+/* Le bloc titre de la page, centré */
+.titre {
+    text-align: center;
+    padding: 30px 10px 10px;
+}
+
+/* UNE seule règle pour les 3 sections : centrées, largeur de lecture */
+main section {
+    text-align: left;
+    max-width: 700px;
+    margin: 0 auto;
+    /* centre le bloc lui-même dans la page */
+    padding: 20px 10px;
+}
+
+
+main section h3 {
+    margin-bottom: 1rem;
+    font-size: 1.3rem;
+    color: #e6e6e6;
+    text-align: center;
+}
+
+/* Un peu d'air sous le paragraphe, avant la liste */
+main section p {
+    margin-bottom: 15px;
+}
+
+/* La liste : sans puces, lignes légèrement aérées */
+main section ul {
+    list-style: none;
+    margin-bottom: 20px;
+}
+
+main section li {
+    padding: 2px 0;
+    line-height: 1.5;
+}
+
+/* Les images : jamais géantes, jamais déformées, centrées */
+main section img {
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    border-radius: 8px;
+    border: 1px solid #222;
+}
+
+/* ===== MOBILE : s'active seulement sous 600px de large ===== */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 2.5rem;
+        /* le titre passe de 80px à ~40px : il tient sur un téléphone */
+    }
+
+    nav ul {
+        gap: 1.2rem;
+        /* écarts resserrés entre les liens */
+        flex-wrap: wrap;
+        /* si ça ne tient toujours pas, les liens passent sur 2 lignes */
+    }
+}
