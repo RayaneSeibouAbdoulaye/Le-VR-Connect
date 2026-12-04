@@ -106,21 +106,17 @@ nav a {
 
 footer {
     position: relative;
-    margin-top: 60px;            /* décolle le footer du contenu, comme sur le template */
+    margin-top: 60px;
+    /* décolle le footer du contenu, comme sur le template */
     padding: 30px 10px;
     text-align: center;
-    font-size: 0.85rem;          /* petit */
-    color: white;                 /* gris éteint : ça s'efface, ça ne crie pas */
+    font-size: 0.85rem;
+    /* petit */
+    color: white;
+    /* gris éteint : ça s'efface, ça ne crie pas */
     font-family: monospace;
 }
-.footer-sign {
-    position: absolute;      /* sort du flux : ne pousse plus rien, se pose où tu dis */
-    right: 15px;             /* collé au bord droit */
-    top: 50%;
-    transform: translateY(-50%);   /* centré verticalement par rapport au footer */
-    color: inherit;
-    text-decoration: none;
-}
+
 
 /* ===== MOBILE : s'active seulement sous 600px de large ===== */
 @media (max-width: 600px) {
@@ -136,4 +132,3 @@ footer {
         /* si ça ne tient toujours pas, les liens passent sur 2 lignes */
     }
 }
-
